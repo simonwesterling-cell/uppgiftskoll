@@ -6,13 +6,14 @@ FUNKTIONER
 - Skapa, ändra och ta bort uppgifter
 - Startdatum, deadline och prioritet
 - Engångsuppgifter och återkommande uppgifter
+- Tilldela en uppgift till en eller flera personer
 - Klarmarkering med namn och kommentar
 - Exportera och importera säkerhetskopia som JSON
 - Påminnelser och webbläsarnotiser
 - Separata startsidor för SW och JS; välj användare med "Ändra användare"
 - Varje startsida visar de fem närmaste aktiva uppgifterna utan beskrivning
 
-SW ser uppgifter märkta SW, FA och S. JS ser uppgifter märkta JS, FA och S.
+SW ser uppgifter tilldelade SW, FA eller S. JS ser uppgifter tilldelade JS, FA eller S.
 Vald användare sparas lokalt i webbläsaren, så varje enhet kan ha sin egen vy.
 
 MOLNSYNK MED SUPABASE
