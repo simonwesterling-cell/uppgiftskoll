@@ -9,3 +9,29 @@ FUNKTIONER
 - Klarmarkering med namn och kommentar
 - Exportera och importera säkerhetskopia som JSON
 - Påminnelser och webbläsarnotiser
+
+MOLNSYNK MED SUPABASE
+
+1. Skapa ett kostnadsfritt projekt på supabase.com.
+2. Öppna SQL Editor i projektet och kör följande SQL:
+
+create table if not exists public.uppgiftskoll_state (
+  id text primary key,
+  payload jsonb not null,
+  updated_at timestamptz not null default now()
+);
+
+alter table public.uppgiftskoll_state enable row level security;
+
+create policy "Shared app read" on public.uppgiftskoll_state
+  for select using (true);
+
+create policy "Shared app insert" on public.uppgiftskoll_state
+  for insert with check (true);
+
+create policy "Shared app update" on public.uppgiftskoll_state
+  for update using (true) with check (true);
+
+3. I Supabase, öppna Settings > API. Kopiera Project URL och anon/public key.
+4. Öppna Uppgiftskoll på varje enhet, gå till Molnsynk och ange samma uppgifter.
+5. Klicka Anslut och synka. Alla ändringar synkas automatiskt var 15:e sekund och vid sparning.
