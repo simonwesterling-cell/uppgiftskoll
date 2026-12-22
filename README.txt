@@ -9,6 +9,11 @@ FUNKTIONER
 - Klarmarkering med namn och kommentar
 - Exportera och importera säkerhetskopia som JSON
 - Påminnelser och webbläsarnotiser
+- Separata startsidor för SW och JS; välj användare med "Ändra användare"
+- Varje startsida visar de fem närmaste aktiva uppgifterna utan beskrivning
+
+SW ser uppgifter märkta SW, FA och S. JS ser uppgifter märkta JS, FA och S.
+Vald användare sparas lokalt i webbläsaren, så varje enhet kan ha sin egen vy.
 
 MOLNSYNK MED SUPABASE
 
